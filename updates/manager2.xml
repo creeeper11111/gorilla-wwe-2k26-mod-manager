@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <gorillaUpdate>
-  <version>2.0.21</version>
-  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.21/Gorilla.Mod.Manager.26.exe</packageUrl>
-  <sha256>53CF10FB7D909BF35AEA01A0F9A2BD453F8AFDE19CA5A21128F6B43B2D947A2F</sha256>
-  <notes>[required] Works with the WWE 2K26 game update of 16 December. Discovery fixes: a mod with an untagged moves list no longer stops move packs; a move put on a free number now jumps to its new number; moves files made by TRIBUTE no longer give "Clip readback failed".</notes>
-  <signature>jfkD7wjikWjthaNzu3I6TGSjeE8OK39MdbQlK5J0Leavieu3ny8D0e2STgKb6GqJSN5H8sRg7PVBYHAEgbmamfTeYsY0sUbhtgTN8zOQwXxjrPIYdRhad0Yrx4IarypR3E+/1qq/fJbwpZ0jhTjYKOwZLwlg6PmTRkgEcMsgu5ZFkhIaMzgFWdO7UCHzoRyhPrwgZZ7/1FxL5kFj38z9OsOq5rMCVzS32kFB7sMCy3HibtoF1dw+RwdpaSG7IJ8MG9HascMD6jlahd1Fak3T9uvxz0kWfYW+ZaOalM4LQDgj4kSbyKZx2zbvG30/R6mNY48/FSiv3dBABjeSsUdb4lokKStTlolGXDFiutiYz1gTdBI5lkN5ow4Yce3Fz6ZipYdEfS6WrTKrEri/V6Qw7M5sDPNzhRatyKo+4qorR3LjxXeja3xKQrsQZ0AKmRw5ykh76ZbNqg2i+kUbXUzUEp1Gd7QRQRQm7NpjfY82Ph+6paOA/nk4u4L2XXbp97zw</signature>
+  <version>2.0.22</version>
+  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.22/Gorilla.Mod.Manager.26.exe</packageUrl>
+  <sha256>52B46876C7E2DFC407010DDAFDD92430D664C38C888D7A65434082CB6B12C5D3</sha256>
+  <notes>[required] Updating inside Gorilla now also brings the fixed Discovery move-list reader. Discovery: a move pack that 2.0.20 put on a free number is now seen as already in, so dropping it again no longer adds a second copy, and Remove takes the old copy out.</notes>
+  <signature>X+J0YUAuLYPMpFeNfHkcXs08yHJWaTuMyEDy6F8t/dPyjxNJC+dKXJ/5QvMBHhbKnfxmc6oCWpPkOrmXXSnwwLkQ26yWFxEp1VoMqLcuHAzgiWDQAcnmfbTNRlDNyhyLDVFJENnca8fZC7iXTh9Z2Py64bOUS2jqWoIYcCFg+ylh2tJ7EpnK7t01j0Yohh/xKMfl7koHWRojAyQOrGYfkr6Sm1YtBsCo54gZb36+Bx7RiW3FBzzik4raiTW2Yz2vJGnpa5lun5MJWFcQhXzcDr1ay3hcKBXxxMDUMvP57zv4wsrH+JhSvzaehuA2dy7zPTliCxiHjdQHDzxgJ1FEyLuYrSrzHhEg0uYmbBIpUOJk9MaJTU0Qg0wpDd5/X0xaf/D5BRX0Qq8XpNJ2DxiZ3IQ3OnumNMLPh2BBHtgERmE8pP9JObeCAh8A+IhXAwLcE4/JA4XT8gXje3KJhN60UX+NcXrrMffaPlPVBdJw1T1tPOY9bvTR0mjidt1ZGpN5</signature>
 </gorillaUpdate>
