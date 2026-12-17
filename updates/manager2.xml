@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <gorillaUpdate>
-  <version>2.0.20</version>
-  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.20/Gorilla.Mod.Manager.26.exe</packageUrl>
-  <sha256>05835E3B086547E1F627F4C8CA70AB42E050FA587CCF147B8260F99019DF47A4</sha256>
-  <notes>[required] New: arena packs. Gorilla can now add a whole custom arena (with its own sound) in TRIBUTE and Discovery - needed for the Gorilla Storm Mode Arena. If another arena already uses its number, Gorilla puts it on the next free number. TRIBUTE: new Arenas tab on My TRIBUTE.</notes>
-  <signature>XbdmuLaRvenjITkCme8a1CT8SVV2yY1dIO34JPG8KJwmpNFgslE9BWpA8b99qeK5F/VllXGTCMGdUrc+kZioov/bRqHiX3trpurpHG4fVL6XY57AFrAHjkHwNPdILYzSQp4O5rXmxyDgoMIM7f9feSRqZejGvAnpCFELR/5jv27PVk60v1EHGenkp74wCBasRyI+pukYwQZDaw8lqcDPPGURIXkS1knJ72YdY0oy+fviTYsganglVcqwM/wL9Tz1b5YVU56jqzJJX2RfJ5oCFKzXmxaKvv3xBokW1nWu5iaNNFIucxvQpEoJxh8bqyt36smEvU/+E6uCE0z7IeyNvRgfXVLnPouf2ZoWxeo2PpVGRQZN/OjEG77Hbhuu6PG6SRtQyCw7RAHXWM7Phg8RG9D1MAbeWFrCF/elYathsLmLX/ouLG9XDxvf9nXMR7rv8iThjton6+Gfa4rlw9SS0VM4HPOswg4mIrltfxQtzzdN+kCsdsEhaT8kd1i6yGMV</signature>
+  <version>2.0.21</version>
+  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.21/Gorilla.Mod.Manager.26.exe</packageUrl>
+  <sha256>53CF10FB7D909BF35AEA01A0F9A2BD453F8AFDE19CA5A21128F6B43B2D947A2F</sha256>
+  <notes>[required] Works with the WWE 2K26 game update of 16 December. Discovery fixes: a mod with an untagged moves list no longer stops move packs; a move put on a free number now jumps to its new number; moves files made by TRIBUTE no longer give "Clip readback failed".</notes>
+  <signature>jfkD7wjikWjthaNzu3I6TGSjeE8OK39MdbQlK5J0Leavieu3ny8D0e2STgKb6GqJSN5H8sRg7PVBYHAEgbmamfTeYsY0sUbhtgTN8zOQwXxjrPIYdRhad0Yrx4IarypR3E+/1qq/fJbwpZ0jhTjYKOwZLwlg6PmTRkgEcMsgu5ZFkhIaMzgFWdO7UCHzoRyhPrwgZZ7/1FxL5kFj38z9OsOq5rMCVzS32kFB7sMCy3HibtoF1dw+RwdpaSG7IJ8MG9HascMD6jlahd1Fak3T9uvxz0kWfYW+ZaOalM4LQDgj4kSbyKZx2zbvG30/R6mNY48/FSiv3dBABjeSsUdb4lokKStTlolGXDFiutiYz1gTdBI5lkN5ow4Yce3Fz6ZipYdEfS6WrTKrEri/V6Qw7M5sDPNzhRatyKo+4qorR3LjxXeja3xKQrsQZ0AKmRw5ykh76ZbNqg2i+kUbXUzUEp1Gd7QRQRQm7NpjfY82Ph+6paOA/nk4u4L2XXbp97zw</signature>
 </gorillaUpdate>
