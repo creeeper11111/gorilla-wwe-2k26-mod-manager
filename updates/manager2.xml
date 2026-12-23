@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <gorillaUpdate>
-  <version>2.0.23</version>
-  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.23/Gorilla.Mod.Manager.26.exe</packageUrl>
-  <sha256>AE5D1DFDFBD01B7406E1CF1F7519980ACEB81F96E0FE748BC5224DB92835D048</sha256>
-  <notes>[required] Arena packs can now carry an arena's own transition video, its own crowd and a water look. Discovery: entrances whose props have their own physics and setup files now go in (before: "This prop asset needs a relocation profile"). Dropping a whole arena zip no longer also offers its manual install folders.</notes>
-  <signature>jVt+mX+lfzyhbkFWxOs18facaOh/Ppjw+cEIqsLYL0DQeTY96vtrzm7rtWqL1ye31NyjjHCaQqnO0eHA7HGiam4XpVVcXcwVA/Hn8vIqqLtayTKp+1xgnccaE7mHHVRc+IXN7GzqFoAItJ4qQ3bTjPyyOW/kivwB68nj2y99DksO2KblaHIJWURoHJ8/wQaNqpnCdZTuW616Tv0jTbB070ueLJjz4QBRG/jpaJdIuNmK4Hq4mOVAU6fRwpTgAAR6c0Oq1kFJEgh4fV3plj3XonPnkw/wi1bw1gQwKX2d1t1b/ZjYz/9dlCL2UQNzGEjMizs0oGJltQpEp0wmqdckGJxU4XBPDeZ+2OgAkepOhLSUWG4vcikhEs1JruPZzn/XHFwTOL8/+0G/hQcaiNPef4f0XbZsmNKdvE+0731o8k9GdiO8sgBRyCkXhFWLaQ5WRdA4zz3oZf75zXbmZxeX4j01TPy68uRHkLlg/yiTDj8GuYNymQnze3nBq1u1ykVO</signature>
+  <version>2.0.24</version>
+  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.24/Gorilla.Mod.Manager.26.exe</packageUrl>
+  <sha256>A680F9A3068D6936DE27C927D53E12F401A6F9D3828B155F17493329B1C2B716</sha256>
+  <notes>[required] Fixed: "Can't add ... two of your entries say the same" on arena packs. Arenas now go in even when another arena mod put one number in your arena lists twice. Your own entries stay as they are. Already have the arena zip? Just drop it again.</notes>
+  <signature>bWzJ755Q93pZK9bjFMzJ6mXsLbXfioMSjE5p8mdOlMZsH7nSIwypQHR1c1lWXrHl3S/jK+se7b6BgOFfzksTVDZYSHbsszm6NS9TjwkgIVxQw+e/gH6PdSzvK/nRmx9mzAmg+HEJYL1+Yu7L0mo6P/BrM+EolrDJJkG3a+g5QjJI7ad7/R50vEVrd39ygKNY5AP01Yh7ui09gk9/TBCnM1e+9RaNpJu0rTdsPRKYn6s8awKKQpQaMT+1uB+ykLuNlOhtQz85bMwhO0f2zMy6JzRCHCRgS8y3YH1rdlPi2cPp4/uPPXg3VlrzSHprZv40jAj3Dfk+gzuqSX+XT9mAJ+0gmGWdE053cjPZIdgTp0jF46KKwRYe2qhSeouUS3ruD8DHoi/EQM55z/sPYFupJlRBSo4iB88rHk1YaOZBvsTFGc0B1A6CVRd4PhRLpJeLd9qilbOAmBF+OlTuNsyR+4PgI47Sfai6qvGUbHFEsrICcfGE3Od15oqz1oVWW9nm</signature>
 </gorillaUpdate>
