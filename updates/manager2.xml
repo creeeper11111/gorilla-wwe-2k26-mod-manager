@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <gorillaUpdate>
-  <version>2.0.24</version>
-  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.24/Gorilla.Mod.Manager.26.exe</packageUrl>
-  <sha256>A680F9A3068D6936DE27C927D53E12F401A6F9D3828B155F17493329B1C2B716</sha256>
-  <notes>[required] Fixed: "Can't add ... two of your entries say the same" on arena packs. Arenas now go in even when another arena mod put one number in your arena lists twice. Your own entries stay as they are. Already have the arena zip? Just drop it again.</notes>
-  <signature>bWzJ755Q93pZK9bjFMzJ6mXsLbXfioMSjE5p8mdOlMZsH7nSIwypQHR1c1lWXrHl3S/jK+se7b6BgOFfzksTVDZYSHbsszm6NS9TjwkgIVxQw+e/gH6PdSzvK/nRmx9mzAmg+HEJYL1+Yu7L0mo6P/BrM+EolrDJJkG3a+g5QjJI7ad7/R50vEVrd39ygKNY5AP01Yh7ui09gk9/TBCnM1e+9RaNpJu0rTdsPRKYn6s8awKKQpQaMT+1uB+ykLuNlOhtQz85bMwhO0f2zMy6JzRCHCRgS8y3YH1rdlPi2cPp4/uPPXg3VlrzSHprZv40jAj3Dfk+gzuqSX+XT9mAJ+0gmGWdE053cjPZIdgTp0jF46KKwRYe2qhSeouUS3ruD8DHoi/EQM55z/sPYFupJlRBSo4iB88rHk1YaOZBvsTFGc0B1A6CVRd4PhRLpJeLd9qilbOAmBF+OlTuNsyR+4PgI47Sfai6qvGUbHFEsrICcfGE3Od15oqz1oVWW9nm</signature>
+  <version>2.0.25</version>
+  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.25/Gorilla.Mod.Manager.26.exe</packageUrl>
+  <sha256>E4ABC00FD914B0B1879914545EF6C570F4D30FE4F986FA1ADCB90E0B140EF592</sha256>
+  <notes>[required] Fixed: "arena can't go in, its own video number is taken" and every error like it. When another mod already uses an arena's or entrance's number, video, sound, file names or prop, Gorilla now moves the new one to a free place by itself. Your other mods stay as they are. Already have the arena zip? Just drop it again.</notes>
+  <signature>B/sBh0r+Ru9+scL/5GBtbbWmZuYxlcekg1HxkhKzaPAyu1KSSf+rka8vv8BGkDtuOeuOtfTShKEvI1/s+M8OlmsCE83FZgstfNW39xVyZvipZk1h1TN26V9AFcln0EE1c6eOlXPkMeZqPd9l1Zze05JYJfv7yvykKE1Y4GCRX1/u78u0OdgSyjRny+ZWYS/9QyMXfpLy2szkGd2sDSq+hWWHXSZ/wuf6/yBpkbxWveBde4wgUYU+nqpGg8BG96o55ELNu33d4WItUYDcqigkMo6mymbZLsIlPOOp5iAI0eFK9EXXtaW8ElonR5uOtbnqW3T25r+3DYYm9FhFKWNv8jJloh5v5dO5kmhO/MhSstXrgYhyfvDoxw9rVrbhm+MTM1Mke/omAdzFheae2o1VovjYn1hZS042WCqdDT/cpWrtVI2XXzwUB5rLt/lOrjw+OesE9dRZdNMfiCIjEExMq8oo8NCCngaw4zg03Ee48JGkJ8Ns8YRaXVvpiW5iwpgH</signature>
 </gorillaUpdate>
