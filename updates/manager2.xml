@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <gorillaUpdate>
-  <version>2.0.25</version>
-  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.25/Gorilla.Mod.Manager.26.exe</packageUrl>
-  <sha256>E4ABC00FD914B0B1879914545EF6C570F4D30FE4F986FA1ADCB90E0B140EF592</sha256>
-  <notes>[required] Fixed: "arena can't go in, its own video number is taken" and every error like it. When another mod already uses an arena's or entrance's number, video, sound, file names or prop, Gorilla now moves the new one to a free place by itself. Your other mods stay as they are. Already have the arena zip? Just drop it again.</notes>
-  <signature>B/sBh0r+Ru9+scL/5GBtbbWmZuYxlcekg1HxkhKzaPAyu1KSSf+rka8vv8BGkDtuOeuOtfTShKEvI1/s+M8OlmsCE83FZgstfNW39xVyZvipZk1h1TN26V9AFcln0EE1c6eOlXPkMeZqPd9l1Zze05JYJfv7yvykKE1Y4GCRX1/u78u0OdgSyjRny+ZWYS/9QyMXfpLy2szkGd2sDSq+hWWHXSZ/wuf6/yBpkbxWveBde4wgUYU+nqpGg8BG96o55ELNu33d4WItUYDcqigkMo6mymbZLsIlPOOp5iAI0eFK9EXXtaW8ElonR5uOtbnqW3T25r+3DYYm9FhFKWNv8jJloh5v5dO5kmhO/MhSstXrgYhyfvDoxw9rVrbhm+MTM1Mke/omAdzFheae2o1VovjYn1hZS042WCqdDT/cpWrtVI2XXzwUB5rLt/lOrjw+OesE9dRZdNMfiCIjEExMq8oo8NCCngaw4zg03Ee48JGkJ8Ns8YRaXVvpiW5iwpgH</signature>
+  <version>2.0.26</version>
+  <packageUrl>https://github.com/creeeper11111/gorilla-wwe-2k26-mod-manager/releases/download/v2.0.26/Gorilla.Mod.Manager.26.exe</packageUrl>
+  <sha256>F88788A8619DFF16B14E37153A8103CD6CB936122E718AD973F0CD38A5552D2E</sha256>
+  <notes>[required] Fixed for Discovery: "Installed mod check stopped: out of the range of valid values". One mod file that cannot be read no longer stops your pack. Gorilla names that mod and adds the pack. Your other mods stay as they are. Drop your pack again.</notes>
+  <signature>SogkvS5RjGDmc6nWHQ3NIgemCWJTsbnBu1okyQl800iMBfKXQTVtlX5Bq+lLdsq+5bSsr3M6XmwmucQ26F063EN1H6iM8NvSVjQT60leYRLDOIV2fDnEY2f9hgOC6lLBg/Tes1S0zl8189nXTQNpLOv/v5D1QOUgi5OKxDSaF34960vjFQOJa3955UahCL+M8cMnd67R4nRubUrtz51YEtjSjHv1uu9oBedZJgl6tgCCeMEMkPN5032ALtJGJlxi4XFvQm8XAQN8yNqVBJCvPt4G/K2fKC7VHpz4eD3of2TXK5ZrvJ3pHNzHWXkw11JjN+k58mvmQXDsq6Mmip5itCFs7DCsBzICufyCHWw2qs31vfhPkptK8OGIgKTLXNSwRaaE04GKp8a6CKNLwV9ig0v99ZuNDD3TkesC2vvjgr78cKlPpssbeFiVdJbqh8ZU713hJbXbCCYmJIrBOdF6CNct/iFIyIFeTFPAHku+slLtQ+4nBYjbD3KO5wyt49au</signature>
 </gorillaUpdate>
